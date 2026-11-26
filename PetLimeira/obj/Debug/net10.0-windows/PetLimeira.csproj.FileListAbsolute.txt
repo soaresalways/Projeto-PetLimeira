@@ -50,3 +50,4 @@ C:\Users\tauan.mssiqueira\source\repos\PetLimeira\PetLimeira\PetLimeira\bin\Debu
 C:\Users\tauan.mssiqueira\source\repos\PetLimeira\PetLimeira\PetLimeira\obj\Debug\net10.0-windows\PetLimeira.Forms.LoginForm.resources
 C:\Users\tauan.mssiqueira\source\repos\PetLimeira\PetLimeira\PetLimeira\bin\Debug\net10.0-windows\FontAwesome.Sharp.dll
 C:\Users\tauan.mssiqueira\source\repos\PetLimeira\PetLimeira\PetLimeira\obj\Debug\net10.0-windows\PetLimeira.Forms.AnimaisCadastroForm.resources
+C:\Users\tauan.mssiqueira\source\repos\PetLimeira\PetLimeira\PetLimeira\obj\Debug\net10.0-windows\PetLimeira.sourcelink.json
